@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-25T16:12:37.821295Z",
+  "generated": "2026-12-25T16:14:24.877536Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 132,
-  "single": 85,
+  "total": 133,
+  "single": 86,
   "multi": 47,
   "no_link": 59,
   "entries": {
@@ -2421,6 +2421,20 @@
         }
       ],
       "single": false,
+      "date": "2026-12-20"
+    },
+    "18136030849840643": {
+      "post_url": "https://www.instagram.com/reel/DhYDWnFJvW_/",
+      "product": "boAt Airdopes 101v2 (Pitch Black)",
+      "price": "899",
+      "links": [
+        {
+          "product": "boAt Airdopes 101v2 (Pitch Black)",
+          "price": "899",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCH8GEKAWPTYGGY&affid=kiranmank"
+        }
+      ],
+      "single": true,
       "date": "2026-12-20"
     },
     "17957411718050084": {
