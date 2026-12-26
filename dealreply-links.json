@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-26T13:12:23.542970Z",
+  "generated": "2026-12-26T16:12:35.821096Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 137,
-  "single": 88,
+  "total": 138,
+  "single": 89,
   "multi": 49,
   "no_link": 59,
   "entries": {
@@ -2612,6 +2612,20 @@
         }
       ],
       "single": false,
+      "date": "2026-12-20"
+    },
+    "18006783120043392": {
+      "post_url": "https://www.instagram.com/reel/DhaiNjHzaFV/",
+      "product": "Noise TWO Wireless Bluetooth Headset (Bold Black)",
+      "price": "1499",
+      "links": [
+        {
+          "product": "Noise TWO Wireless Bluetooth Headset (Bold Black)",
+          "price": "1499",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCGGXFHYJKAAFGD&affid=kiranmank"
+        }
+      ],
+      "single": true,
       "date": "2026-12-20"
     }
   }
