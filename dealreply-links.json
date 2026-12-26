@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-26T10:12:38.747158Z",
+  "generated": "2026-12-26T13:12:23.542970Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 135,
+  "total": 137,
   "single": 88,
-  "multi": 47,
+  "multi": 49,
   "no_link": 59,
   "entries": {
     "18110667776266182": {
@@ -2559,6 +2559,59 @@
         }
       ],
       "single": true,
+      "date": "2026-12-20"
+    },
+    "18106542011428086": {
+      "post_url": "https://www.instagram.com/p/DhaWmDmjtlh/",
+      "product": "Fire-Boltt Rise X Smartwatch (Blue)",
+      "price": "1499",
+      "links": [
+        {
+          "product": "Fire-Boltt Rise X Smartwatch (Blue)",
+          "price": "1499",
+          "url": "https://www.flipkart.com/product/p/itm?pid=SMWHJZU7ZQG67URF&affid=kiranmank"
+        },
+        {
+          "product": "boAt Lunar Discovery Smartwatch (Active Black)",
+          "price": "1799",
+          "url": "https://www.flipkart.com/product/p/itm?pid=SMWH44GEEK2WDVHU&affid=kiranmank"
+        },
+        {
+          "product": "Portronics 549 24W Bluetooth Party Speaker (Black)",
+          "price": "1099",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCFJN4KGGNYPRWU&affid=kiranmank"
+        },
+        {
+          "product": "EVM EnSonic Wireless Headphone (Grey)",
+          "price": "679",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHHN75K7GH5HZ2&affid=kiranmank"
+        },
+        {
+          "product": "Portronics Toad 14 Wireless Mouse (Black)",
+          "price": "346",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCG9XNPCGE5CYG4&affid=kiranmank"
+        }
+      ],
+      "single": false,
+      "date": "2026-12-20"
+    },
+    "18153139564577459": {
+      "post_url": "https://www.instagram.com/p/DhaWoubjrsS/",
+      "product": "Sa Rasa Women Floral Print Anarkali Kurta (Rust)",
+      "price": "470",
+      "links": [
+        {
+          "product": "Sa Rasa Women Floral Print Anarkali Kurta (Rust)",
+          "price": "470",
+          "url": "https://www.flipkart.com/product/p/itm?pid=KTAHSKKSVVDMZ3X4&affid=kiranmank"
+        },
+        {
+          "product": "TRIPR Solid Men Round Neck T-Shirt (Pack of 4)",
+          "price": "453",
+          "url": "https://www.flipkart.com/product/p/itm?pid=TSHHHXJJHRADBJPS&affid=kiranmank"
+        }
+      ],
+      "single": false,
       "date": "2026-12-20"
     }
   }
