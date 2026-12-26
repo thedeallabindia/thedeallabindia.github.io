@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-26T07:12:25.003808Z",
+  "generated": "2026-12-26T10:12:38.747158Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 134,
-  "single": 87,
+  "total": 135,
+  "single": 88,
   "multi": 47,
   "no_link": 59,
   "entries": {
@@ -2542,6 +2542,20 @@
           "product": "boAt Stone 310 Bluetooth Speaker (Raging Black)",
           "price": "1499",
           "url": "https://www.flipkart.com/product/p/itm?pid=ACCHBCGFWVMYH9HK&affid=kiranmank"
+        }
+      ],
+      "single": true,
+      "date": "2026-12-20"
+    },
+    "18130597910513446": {
+      "post_url": "https://www.instagram.com/reel/DhZ6hpouJLH/",
+      "product": "SONY MDR-ZX310AP Wired Headphones (Blue)",
+      "price": "851",
+      "links": [
+        {
+          "product": "SONY MDR-ZX310AP Wired Headphones (Blue)",
+          "price": "851",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCDQZAUQJUJ7CAG&affid=kiranmank"
         }
       ],
       "single": true,
