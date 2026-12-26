@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-26T01:12:21.396403Z",
+  "generated": "2026-12-26T04:12:21.082595Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 133,
-  "single": 86,
+  "total": 134,
+  "single": 87,
   "multi": 47,
   "no_link": 59,
   "entries": {
@@ -2528,6 +2528,20 @@
           "product": "HOPPUP S40 Earbuds with 13MM Drivers, 40H Playtime, Rage Mode, ENC & Type-C Bluetooth Gaming (Blue)",
           "price": "599",
           "url": "https://www.flipkart.com/product/p/itm?pid=ACCGPW7JKY6HF3A6&affid=kiranmank"
+        }
+      ],
+      "single": true,
+      "date": "2026-12-20"
+    },
+    "18360537652252834": {
+      "post_url": "https://www.instagram.com/p/DhZb1iqDlFQ/",
+      "product": "boAt Stone 310 Bluetooth Speaker (Raging Black)",
+      "price": "1499",
+      "links": [
+        {
+          "product": "boAt Stone 310 Bluetooth Speaker (Raging Black)",
+          "price": "1499",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHBCGFWVMYH9HK&affid=kiranmank"
         }
       ],
       "single": true,
