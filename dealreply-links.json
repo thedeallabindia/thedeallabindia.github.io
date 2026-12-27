@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-27T13:12:37.219848Z",
+  "generated": "2026-12-27T13:26:14.486365Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 141,
+  "total": 142,
   "single": 91,
-  "multi": 50,
-  "no_link": 60,
+  "multi": 51,
+  "no_link": 59,
   "entries": {
     "18110667776266182": {
       "post_url": "https://www.instagram.com/p/De3Ta80idhI/",
@@ -2685,6 +2685,35 @@
           "product": "Pigeon Favourite Multi Cooker Electric Kettle",
           "price": "899",
           "url": "https://www.flipkart.com/product/p/itm?pid=EKTFP5XD7NKDMXHB&affid=kiranmank"
+        }
+      ],
+      "single": false,
+      "date": "2026-12-20"
+    },
+    "18141883261680908": {
+      "post_url": "https://www.instagram.com/p/Dhc6vyriRJn/",
+      "product": "Akshatani Women Embroidered Straight Kurta (Pink)",
+      "price": "401",
+      "links": [
+        {
+          "product": "Akshatani Women Embroidered Straight Kurta (Pink)",
+          "price": "401",
+          "url": "https://www.flipkart.com/product/p/itm?pid=KTAHFVU7NJPHFK9Z&affid=kiranmank"
+        },
+        {
+          "product": "METRONAUT Women Fit and Flare Midi Dress (Maroon)",
+          "price": "758",
+          "url": "https://www.flipkart.com/product/p/itm?pid=DREHAKT9SEBKQGB5&affid=kiranmank"
+        },
+        {
+          "product": "Leriya Fashion Women Bodycon Mini Dress (Maroon)",
+          "price": "567",
+          "url": "https://www.flipkart.com/product/p/itm?pid=DREHGGFFZM2YXZ5U&affid=kiranmank"
+        },
+        {
+          "product": "Allen Solly Graphic Print Men Round Neck T-Shirt (Red)",
+          "price": "479",
+          "url": "https://www.flipkart.com/product/p/itm?pid=TSHFX83FHXKRTFMJ&affid=kiranmank"
         }
       ],
       "single": false,
