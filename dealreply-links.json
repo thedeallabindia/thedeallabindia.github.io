@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-27T07:12:35.381150Z",
+  "generated": "2026-12-27T10:12:34.177335Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 139,
-  "single": 90,
+  "total": 140,
+  "single": 91,
   "multi": 49,
   "no_link": 59,
   "entries": {
@@ -2637,6 +2637,20 @@
           "product": "boAt Airdopes Prime 513 ANC (Ivory Glow)",
           "price": "1499",
           "url": "https://www.flipkart.com/product/p/itm?pid=ACCHE5DZCNWEJGZW&affid=kiranmank"
+        }
+      ],
+      "single": true,
+      "date": "2026-12-20"
+    },
+    "18090785660528176": {
+      "post_url": "https://www.instagram.com/reel/DhcgmHwsqz-/",
+      "product": "Noise Buds VS102 TWS Earbuds (Pearl White)",
+      "price": "1099",
+      "links": [
+        {
+          "product": "Noise Buds VS102 TWS Earbuds (Pearl White)",
+          "price": "1099",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCG5NFKBFFJ3XX4&affid=kiranmank"
         }
       ],
       "single": true,
