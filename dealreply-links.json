@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-27T10:12:34.177335Z",
+  "generated": "2026-12-27T13:12:37.219848Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 140,
+  "total": 141,
   "single": 91,
-  "multi": 49,
-  "no_link": 59,
+  "multi": 50,
+  "no_link": 60,
   "entries": {
     "18110667776266182": {
       "post_url": "https://www.instagram.com/p/De3Ta80idhI/",
@@ -2654,6 +2654,40 @@
         }
       ],
       "single": true,
+      "date": "2026-12-20"
+    },
+    "17924494332552669": {
+      "post_url": "https://www.instagram.com/p/Dhc6nXTCVfq/",
+      "product": "boAt Wave Fury Smartwatch (Teal Green)",
+      "price": "1099",
+      "links": [
+        {
+          "product": "boAt Wave Fury Smartwatch (Teal Green)",
+          "price": "1099",
+          "url": "https://www.flipkart.com/product/p/itm?pid=SMWGQHN4GNAVXD8H&affid=kiranmank"
+        },
+        {
+          "product": "NOVA NHT-1052 Trimmer (Black)",
+          "price": "699",
+          "url": "https://www.flipkart.com/product/p/itm?pid=TMRFZ9NQWGHEKQBS&affid=kiranmank"
+        },
+        {
+          "product": "boAt Airdopes 161/163 (Pebble Black)",
+          "price": "1299",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCG6DS7WDJHGWSH&affid=kiranmank"
+        },
+        {
+          "product": "ZEBRONICS County 5 Plus Bluetooth Speaker (Black)",
+          "price": "699",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHFZ5GGFTFB4XK&affid=kiranmank"
+        },
+        {
+          "product": "Pigeon Favourite Multi Cooker Electric Kettle",
+          "price": "899",
+          "url": "https://www.flipkart.com/product/p/itm?pid=EKTFP5XD7NKDMXHB&affid=kiranmank"
+        }
+      ],
+      "single": false,
       "date": "2026-12-20"
     }
   }
