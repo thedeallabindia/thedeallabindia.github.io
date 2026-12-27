@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-27T13:26:14.486365Z",
+  "generated": "2026-12-27T16:12:36.919568Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 142,
-  "single": 91,
+  "total": 143,
+  "single": 92,
   "multi": 51,
   "no_link": 59,
   "entries": {
@@ -2717,6 +2717,20 @@
         }
       ],
       "single": false,
+      "date": "2026-12-20"
+    },
+    "18040132118668124": {
+      "post_url": "https://www.instagram.com/reel/DhdJL4pO1Hg/",
+      "product": "Noise Airwave Crest Neckband (Velvet Blue)",
+      "price": "1199",
+      "links": [
+        {
+          "product": "Noise Airwave Crest Neckband (Velvet Blue)",
+          "price": "1199",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHEGHBXNANUSAR&affid=kiranmank"
+        }
+      ],
+      "single": true,
       "date": "2026-12-20"
     }
   }
