@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-27T01:12:36.959311Z",
+  "generated": "2026-12-27T04:12:34.601695Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 138,
-  "single": 89,
+  "total": 139,
+  "single": 90,
   "multi": 49,
   "no_link": 59,
   "entries": {
@@ -2623,6 +2623,20 @@
           "product": "Noise TWO Wireless Bluetooth Headset (Bold Black)",
           "price": "1499",
           "url": "https://www.flipkart.com/product/p/itm?pid=ACCGGXFHYJKAAFGD&affid=kiranmank"
+        }
+      ],
+      "single": true,
+      "date": "2026-12-20"
+    },
+    "18000137973113381": {
+      "post_url": "https://www.instagram.com/p/DhcAxs7k1BD/",
+      "product": "boAt Airdopes Prime 513 ANC (Ivory Glow)",
+      "price": "1499",
+      "links": [
+        {
+          "product": "boAt Airdopes Prime 513 ANC (Ivory Glow)",
+          "price": "1499",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHE5DZCNWEJGZW&affid=kiranmank"
         }
       ],
       "single": true,
