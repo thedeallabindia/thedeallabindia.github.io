@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-28T13:12:35.814592Z",
+  "generated": "2026-12-28T16:12:21.813136Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 146,
+  "total": 147,
   "single": 93,
-  "multi": 53,
+  "multi": 54,
   "no_link": 59,
   "entries": {
     "18110667776266182": {
@@ -2795,6 +2795,25 @@
           "product": "Acer Ergonomic Optical Wireless Mouse (Blue)",
           "price": "449",
           "url": "https://www.flipkart.com/product/p/itm?pid=ACCHEYEZDPNWBVCZ&affid=kiranmank"
+        }
+      ],
+      "single": false,
+      "date": "2026-12-20"
+    },
+    "17882071374637011": {
+      "post_url": "https://www.instagram.com/reel/DhftTaPOjjf/",
+      "product": "LEAD: GOBOULT Trail Smartwatch (Raven Black)",
+      "price": "1399",
+      "links": [
+        {
+          "product": "LEAD: GOBOULT Trail Smartwatch (Raven Black)",
+          "price": "1399",
+          "url": "https://www.flipkart.com/product/p/itm?pid=SMWHYJMV4E826X6W&affid=kiranmank"
+        },
+        {
+          "product": "SECOND: Fire-Boltt Ninja Talk Smartwatch (Brown Classic)",
+          "price": "1799",
+          "url": "https://www.flipkart.com/product/p/itm?pid=SMWH9RZMR8KAE3HS&affid=kiranmank"
         }
       ],
       "single": false,
