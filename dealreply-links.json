@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-28T10:12:21.166892Z",
+  "generated": "2026-12-28T13:12:35.814592Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 145,
+  "total": 146,
   "single": 93,
-  "multi": 52,
+  "multi": 53,
   "no_link": 59,
   "entries": {
     "18110667776266182": {
@@ -2761,6 +2761,40 @@
           "product": "SECOND: ZEBRONICS Zeb-Sound Bomb 7 TWS Earbuds (White)",
           "price": "799",
           "url": "https://www.flipkart.com/product/p/itm?pid=ACCGH2GGPXHF2AYK&affid=kiranmank"
+        }
+      ],
+      "single": false,
+      "date": "2026-12-20"
+    },
+    "18177260083479032": {
+      "post_url": "https://www.instagram.com/p/DhferEoEykS/",
+      "product": "Portronics Apollo One 20W Bluetooth Portable Speaker With Wireless Karaoke Mic (Black)",
+      "price": "1349",
+      "links": [
+        {
+          "product": "Portronics Apollo One 20W Bluetooth Portable Speaker With Wireless Karaoke Mic (Black)",
+          "price": "1349",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCH6T2KKHGGRJFP&affid=kiranmank"
+        },
+        {
+          "product": "Kenstar Grilli 750W Grill Sandwich Maker (Black)",
+          "price": "849",
+          "url": "https://www.flipkart.com/product/p/itm?pid=SWME9QYTKUHGWNKC&affid=kiranmank"
+        },
+        {
+          "product": "HP Wired Keyboard and Mouse 160 Combo (Black)",
+          "price": "970",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCFK7AAMQUXSFJ6&affid=kiranmank"
+        },
+        {
+          "product": "boAt 20W PD 5A Wall Charger (White)",
+          "price": "499",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCGJTDT89GQKPPP&affid=kiranmank"
+        },
+        {
+          "product": "Acer Ergonomic Optical Wireless Mouse (Blue)",
+          "price": "449",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHEYEZDPNWBVCZ&affid=kiranmank"
         }
       ],
       "single": false,
