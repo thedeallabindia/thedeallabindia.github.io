@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-28T07:12:20.836229Z",
+  "generated": "2026-12-28T10:12:21.166892Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 144,
+  "total": 145,
   "single": 93,
-  "multi": 51,
+  "multi": 52,
   "no_link": 59,
   "entries": {
     "18110667776266182": {
@@ -2745,6 +2745,25 @@
         }
       ],
       "single": true,
+      "date": "2026-12-20"
+    },
+    "18084816368394216": {
+      "post_url": "https://www.instagram.com/reel/DhfHVs3MH-G/",
+      "product": "LEAD: Mivi DuoPods Blaze TWS Earbuds (Breeze Green)",
+      "price": "749",
+      "links": [
+        {
+          "product": "LEAD: Mivi DuoPods Blaze TWS Earbuds (Breeze Green)",
+          "price": "749",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHEYV9THQDE5ZZ&affid=kiranmank"
+        },
+        {
+          "product": "SECOND: ZEBRONICS Zeb-Sound Bomb 7 TWS Earbuds (White)",
+          "price": "799",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCGH2GGPXHF2AYK&affid=kiranmank"
+        }
+      ],
+      "single": false,
       "date": "2026-12-20"
     }
   }
