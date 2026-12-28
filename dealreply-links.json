@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-28T01:12:20.299103Z",
+  "generated": "2026-12-28T04:12:21.632245Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 143,
-  "single": 92,
+  "total": 144,
+  "single": 93,
   "multi": 51,
   "no_link": 59,
   "entries": {
@@ -2728,6 +2728,20 @@
           "product": "Noise Airwave Crest Neckband (Velvet Blue)",
           "price": "1199",
           "url": "https://www.flipkart.com/product/p/itm?pid=ACCHEGHBXNANUSAR&affid=kiranmank"
+        }
+      ],
+      "single": true,
+      "date": "2026-12-20"
+    },
+    "18158640655546273": {
+      "post_url": "https://www.instagram.com/p/DhelUPGDlOV/",
+      "product": "TRIGGR Ultrabuds Go (Lunar Grey)",
+      "price": "699",
+      "links": [
+        {
+          "product": "TRIGGR Ultrabuds Go (Lunar Grey)",
+          "price": "699",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHMY2CKB9C6AQF&affid=kiranmank"
         }
       ],
       "single": true,
