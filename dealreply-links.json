@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-29T01:12:21.064969Z",
+  "generated": "2026-12-29T04:12:22.472315Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 147,
-  "single": 93,
+  "total": 148,
+  "single": 94,
   "multi": 54,
   "no_link": 59,
   "entries": {
@@ -2817,6 +2817,20 @@
         }
       ],
       "single": false,
+      "date": "2026-12-20"
+    },
+    "18118473023147325": {
+      "post_url": "https://www.instagram.com/p/DhhJulfj2X9/",
+      "product": "TRIGGR Punkheadz Z5 (Noir Black)",
+      "price": "799",
+      "links": [
+        {
+          "product": "TRIGGR Punkheadz Z5 (Noir Black)",
+          "price": "799",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHPJK6DBYN7FUA&affid=kiranmank"
+        }
+      ],
+      "single": true,
       "date": "2026-12-20"
     }
   }
