@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-29T07:12:22.603956Z",
+  "generated": "2026-12-29T10:12:34.591526Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 148,
+  "total": 149,
   "single": 94,
-  "multi": 54,
+  "multi": 55,
   "no_link": 59,
   "entries": {
     "18110667776266182": {
@@ -2831,6 +2831,30 @@
         }
       ],
       "single": true,
+      "date": "2026-12-20"
+    },
+    "17902708794683045": {
+      "post_url": "https://www.instagram.com/reel/DhhsPFuu2BS/",
+      "product": "LEAD: ZEBRONICS County 3 Bluetooth Speaker (Black)",
+      "price": "499",
+      "links": [
+        {
+          "product": "LEAD: ZEBRONICS County 3 Bluetooth Speaker (Black)",
+          "price": "499",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCFKTGTVDTHF7GQ&affid=kiranmank"
+        },
+        {
+          "product": "HP M120 Wireless Mouse (Black)",
+          "price": "445",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCGRU8EZWZFY48K&affid=kiranmank"
+        },
+        {
+          "product": "boAt Type C 1.2 m A to C 65W Cable (Carbon Black, Grey)",
+          "price": "219",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHDG35XRYXD8GT&affid=kiranmank"
+        }
+      ],
+      "single": false,
       "date": "2026-12-20"
     }
   }
