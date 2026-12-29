@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-29T13:12:26.916199Z",
+  "generated": "2026-12-29T16:12:24.253083Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 150,
-  "single": 94,
+  "total": 151,
+  "single": 95,
   "multi": 56,
   "no_link": 59,
   "entries": {
@@ -2889,6 +2889,20 @@
         }
       ],
       "single": false,
+      "date": "2026-12-20"
+    },
+    "18243306982318560": {
+      "post_url": "https://www.instagram.com/reel/DhiTZ-aO9hj/",
+      "product": "Deal: ZEBRONICS Duke Pro (WHP-13) Wireless Headphones (Grey)",
+      "price": "1449",
+      "links": [
+        {
+          "product": "Deal: ZEBRONICS Duke Pro (WHP-13) Wireless Headphones (Grey)",
+          "price": "1449",
+          "url": "https://www.flipkart.com/zebronics-duke-pro-whp-13-50hr-backup-anc-enc-app-support-3eq-modes-bt-v6-0-foldable-bluetooth/p/itmefa3388baea74?pid=ACCHGHGXPYTUFZGD&affid=kiranmank"
+        }
+      ],
+      "single": true,
       "date": "2026-12-20"
     }
   }
