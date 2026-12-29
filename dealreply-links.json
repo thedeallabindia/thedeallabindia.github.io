@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-29T10:12:34.591526Z",
+  "generated": "2026-12-29T13:12:26.916199Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 149,
+  "total": 150,
   "single": 94,
-  "multi": 55,
+  "multi": 56,
   "no_link": 59,
   "entries": {
     "18110667776266182": {
@@ -2852,6 +2852,40 @@
           "product": "boAt Type C 1.2 m A to C 65W Cable (Carbon Black, Grey)",
           "price": "219",
           "url": "https://www.flipkart.com/product/p/itm?pid=ACCHDG35XRYXD8GT&affid=kiranmank"
+        }
+      ],
+      "single": false,
+      "date": "2026-12-20"
+    },
+    "18121268969589861": {
+      "post_url": "https://www.instagram.com/p/DhiBncXD0cu/",
+      "product": "Noise Icon Buzz Smartwatch (Deep Wine)",
+      "price": "1499",
+      "links": [
+        {
+          "product": "Noise Icon Buzz Smartwatch (Deep Wine)",
+          "price": "1499",
+          "url": "https://www.flipkart.com/product/p/itm?pid=SMWGGKT2ZVSZHGHH&affid=kiranmank"
+        },
+        {
+          "product": "ZEBRONICS Juke Bar 3903 120W Soundbar (Black)",
+          "price": "2949",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCH2Z9HVZPEN4BR&affid=kiranmank"
+        },
+        {
+          "product": "NOVA NG 1142 Trimmer (Black)",
+          "price": "945",
+          "url": "https://www.flipkart.com/product/p/itm?pid=TMRHESUGMVZVNNGE&affid=kiranmank"
+        },
+        {
+          "product": "Portronics Konnect Y Type-C Cable 1.5 m (White)",
+          "price": "249",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCH7KSXHFG3KGZU&affid=kiranmank"
+        },
+        {
+          "product": "AMKETTE Hush Pro Spectra Wireless Mouse (Black)",
+          "price": "399",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCGH5FZHZ3HXWBW&affid=kiranmank"
         }
       ],
       "single": false,
