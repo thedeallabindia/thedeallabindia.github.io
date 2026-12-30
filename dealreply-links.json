@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-30T07:12:21.031608Z",
+  "generated": "2026-12-30T10:12:21.707618Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 152,
-  "single": 96,
+  "total": 153,
+  "single": 97,
   "multi": 56,
   "no_link": 59,
   "entries": {
@@ -2914,6 +2914,20 @@
           "product": "TRIGGR Raze 1 (Red Void)",
           "price": "699",
           "url": "https://www.flipkart.com/product/p/itm?pid=ACCHKBK5ZADHG5NF&affid=kiranmank"
+        }
+      ],
+      "single": true,
+      "date": "2026-12-20"
+    },
+    "18074996642789160": {
+      "post_url": "https://www.instagram.com/reel/DhkPBTLO3JL/",
+      "product": "boAt Airdopes Supreme (Sporty Blue)",
+      "price": "1199",
+      "links": [
+        {
+          "product": "boAt Airdopes Supreme (Sporty Blue)",
+          "price": "1199",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCGWU2AJHZCYMHR&affid=kiranmank"
         }
       ],
       "single": true,
