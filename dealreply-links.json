@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-30T10:12:21.707618Z",
+  "generated": "2026-12-30T13:12:28.503713Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 153,
+  "total": 154,
   "single": 97,
-  "multi": 56,
+  "multi": 57,
   "no_link": 59,
   "entries": {
     "18110667776266182": {
@@ -2931,6 +2931,40 @@
         }
       ],
       "single": true,
+      "date": "2026-12-20"
+    },
+    "17877945075642951": {
+      "post_url": "https://www.instagram.com/p/DhkmWLOD6wl/",
+      "product": "GOBOULT W40 Wireless Earbuds (Ivory White)",
+      "price": "1299",
+      "links": [
+        {
+          "product": "GOBOULT W40 Wireless Earbuds (Ivory White)",
+          "price": "1299",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCGRNFYNKWSPC6D&affid=kiranmank"
+        },
+        {
+          "product": "Mivi Fort S80 80W Soundbar (Black)",
+          "price": "2249",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCGRHA8E3JXMDZN&affid=kiranmank"
+        },
+        {
+          "product": "BEARDO Ape-X Prime Multipurpose Trimmer (Black)",
+          "price": "1140",
+          "url": "https://www.flipkart.com/product/p/itm?pid=TMRGYH9CGGFMHPB5&affid=kiranmank"
+        },
+        {
+          "product": "NUCLETRIC Digital Kitchen Scale 10kg (White)",
+          "price": "319",
+          "url": "https://www.flipkart.com/product/p/itm?pid=WSLH5GB77PC6CTFC&affid=kiranmank"
+        },
+        {
+          "product": "LIGHTFLAME Neo Lite Electric Kettle 1.8 L (Silver)",
+          "price": "483",
+          "url": "https://www.flipkart.com/product/p/itm?pid=EKTHRW3GNFQMK5V6&affid=kiranmank"
+        }
+      ],
+      "single": false,
       "date": "2026-12-20"
     }
   }
