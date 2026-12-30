@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-30T04:12:22.311931Z",
+  "generated": "2026-12-30T04:14:29.545532Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 151,
-  "single": 95,
+  "total": 152,
+  "single": 96,
   "multi": 56,
-  "no_link": 60,
+  "no_link": 59,
   "entries": {
     "18110667776266182": {
       "post_url": "https://www.instagram.com/p/De3Ta80idhI/",
@@ -2900,6 +2900,20 @@
           "product": "Deal: ZEBRONICS Duke Pro (WHP-13) Wireless Headphones (Grey)",
           "price": "1449",
           "url": "https://www.flipkart.com/zebronics-duke-pro-whp-13-50hr-backup-anc-enc-app-support-3eq-modes-bt-v6-0-foldable-bluetooth/p/itmefa3388baea74?pid=ACCHGHGXPYTUFZGD&affid=kiranmank"
+        }
+      ],
+      "single": true,
+      "date": "2026-12-20"
+    },
+    "18154189531492129": {
+      "post_url": "https://www.instagram.com/p/Dhjuq9bDxAa/",
+      "product": "TRIGGR Raze 1 (Red Void)",
+      "price": "699",
+      "links": [
+        {
+          "product": "TRIGGR Raze 1 (Red Void)",
+          "price": "699",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHKBK5ZADHG5NF&affid=kiranmank"
         }
       ],
       "single": true,
