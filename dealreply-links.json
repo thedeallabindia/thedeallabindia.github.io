@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-30T13:12:28.503713Z",
+  "generated": "2026-12-30T16:12:23.205204Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 154,
-  "single": 97,
+  "total": 155,
+  "single": 98,
   "multi": 57,
   "no_link": 59,
   "entries": {
@@ -2965,6 +2965,20 @@
         }
       ],
       "single": false,
+      "date": "2026-12-20"
+    },
+    "18150476662594585": {
+      "post_url": "https://www.instagram.com/reel/Dhk091svn4T/",
+      "product": "Deal: GOBOULT Astra Neo (White) TWS Earbuds",
+      "price": "1099",
+      "links": [
+        {
+          "product": "Deal: GOBOULT Astra Neo (White) TWS Earbuds",
+          "price": "1099",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCGXY5FVH2HXK5E&affid=kiranmank"
+        }
+      ],
+      "single": true,
       "date": "2026-12-20"
     }
   }
