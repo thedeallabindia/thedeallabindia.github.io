@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-31T04:12:20.500537Z",
+  "generated": "2026-12-31T04:19:27.016717Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 155,
-  "single": 98,
+  "total": 156,
+  "single": 99,
   "multi": 57,
   "no_link": 59,
   "entries": {
@@ -2976,6 +2976,20 @@
           "product": "Deal: GOBOULT Astra Neo (White) TWS Earbuds",
           "price": "1099",
           "url": "https://www.flipkart.com/product/p/itm?pid=ACCGXY5FVH2HXK5E&affid=kiranmank"
+        }
+      ],
+      "single": true,
+      "date": "2026-12-20"
+    },
+    "18104854781482332": {
+      "post_url": "https://www.instagram.com/p/DhmTatSDkkb/",
+      "product": "Mivi Duopods B1 (Black)",
+      "price": "599",
+      "links": [
+        {
+          "product": "Mivi Duopods B1 (Black)",
+          "price": "599",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCH8Z35ZAJSR9CU&affid=kiranmank"
         }
       ],
       "single": true,
