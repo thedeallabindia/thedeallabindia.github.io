@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-31T07:12:21.557057Z",
+  "generated": "2026-12-31T10:12:20.425870Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 156,
-  "single": 99,
+  "total": 157,
+  "single": 100,
   "multi": 57,
   "no_link": 59,
   "entries": {
@@ -2990,6 +2990,20 @@
           "product": "Mivi Duopods B1 (Black)",
           "price": "599",
           "url": "https://www.flipkart.com/product/p/itm?pid=ACCH8Z35ZAJSR9CU&affid=kiranmank"
+        }
+      ],
+      "single": true,
+      "date": "2026-12-20"
+    },
+    "17921709495474018": {
+      "post_url": "https://www.instagram.com/reel/DhmxU1EOoGs/",
+      "product": "TRIGGR Kraken X1 (Black)",
+      "price": "799",
+      "links": [
+        {
+          "product": "TRIGGR Kraken X1 (Black)",
+          "price": "799",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCGQ2SND4UPDYAF&affid=kiranmank"
         }
       ],
       "single": true,
