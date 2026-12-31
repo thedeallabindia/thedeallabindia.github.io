@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-31T13:12:21.255635Z",
+  "generated": "2026-12-31T16:12:20.798160Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 158,
-  "single": 100,
-  "multi": 58,
+  "total": 160,
+  "single": 101,
+  "multi": 59,
   "no_link": 59,
   "entries": {
     "18110667776266182": {
@@ -3033,6 +3033,39 @@
           "product": "MOTOROLA AmphisoundX Vibe 120W Soundbar (Black)",
           "price": "3499",
           "url": "https://www.flipkart.com/product/p/itm?pid=ACCHKBMBCJXDVZNY&affid=kiranmank"
+        }
+      ],
+      "single": false,
+      "date": "2026-12-20"
+    },
+    "18041809535854126": {
+      "post_url": "https://www.instagram.com/reel/DhnXjzbTXoe/",
+      "product": "Deal (verified live by parent ~16:52 IST, identical on every field to the coordinator's 16:18 + 16:21 IST checks; re-verified ~7:19 PM IST): Fire-Boltt Hunter Smartwatch — Black SS (stainless-steel mesh strap), Flipkart, PID SMWH8AH6VC7KJ9K9 — Rs 1,299 (MRP Rs 16,999, save Rs 15,700, 92% off); rated 4.1/5, 5,16,415 ratings, 66,481 reviews; InStock. Affiliate: https://www.flipkart.com/product/p/itm?pid=SMWH8AH6VC7KJ9K9&affid=kiranmank",
+      "price": "1299",
+      "links": [
+        {
+          "product": "Deal (verified live by parent ~16:52 IST, identical on every field to the coordinator's 16:18 + 16:21 IST checks; re-verified ~7:19 PM IST): Fire-Boltt Hunter Smartwatch — Black SS (stainless-steel mesh strap), Flipkart, PID SMWH8AH6VC7KJ9K9 — Rs 1,299 (MRP Rs 16,999, save Rs 15,700, 92% off); rated 4.1/5, 5,16,415 ratings, 66,481 reviews; InStock. Affiliate: https://www.flipkart.com/product/p/itm?pid=SMWH8AH6VC7KJ9K9&affid=kiranmank",
+          "price": "1299",
+          "url": "https://www.flipkart.com/product/p/itm?pid=SMWH8AH6VC7KJ9K9&affid=kiranmank"
+        }
+      ],
+      "single": true,
+      "date": "2026-12-20"
+    },
+    "18125145602074724": {
+      "post_url": "https://www.instagram.com/reel/DhndTakzt9U/",
+      "product": "Deals (verified live 31 Dec 2026: hunt ~7:15–7:35 PM IST + pre-publish re-verify ~8:03 PM IST, identical on every field): LEAD ZEBRONICS Duke Pro (WHP-13, Black)",
+      "price": "1699",
+      "links": [
+        {
+          "product": "Deals (verified live 31 Dec 2026: hunt ~7:15–7:35 PM IST + pre-publish re-verify ~8:03 PM IST, identical on every field): LEAD ZEBRONICS Duke Pro (WHP-13, Black)",
+          "price": "1699",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHGHKEFHMQ4UJM&affid=kiranmank"
+        },
+        {
+          "product": "Deals (verified live 31 Dec 2026: hunt ~7:15–7:35 PM IST + pre-publish re-verify ~8:03 PM IST, identical on every field): LEAD ZEBRONICS Duke Pro (WHP-13, Black)",
+          "price": "1699",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHECD7BFBHGVHK&affid=kiranmank"
         }
       ],
       "single": false,
