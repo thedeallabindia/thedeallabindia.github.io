@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-31T10:12:20.425870Z",
+  "generated": "2026-12-31T13:12:21.255635Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 157,
+  "total": 158,
   "single": 100,
-  "multi": 57,
+  "multi": 58,
   "no_link": 59,
   "entries": {
     "18110667776266182": {
@@ -3007,6 +3007,35 @@
         }
       ],
       "single": true,
+      "date": "2026-12-20"
+    },
+    "18456752848135023": {
+      "post_url": "https://www.instagram.com/p/DhnKyjVjgK-/",
+      "product": "Portronics Harmonics Twins S3 TWS Earbuds (White)",
+      "price": "799",
+      "links": [
+        {
+          "product": "Portronics Harmonics Twins S3 TWS Earbuds (White)",
+          "price": "799",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCGHF6B8KYVQDXM&affid=kiranmank"
+        },
+        {
+          "product": "Portronics SoundDrum 1 Bluetooth Speaker (Black)",
+          "price": "937",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCG3Y5YNHVGZDRE&affid=kiranmank"
+        },
+        {
+          "product": "Mivi Fort Sonic 100 Soundbar (Black)",
+          "price": "2999",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHEYVCVJAZMCYF&affid=kiranmank"
+        },
+        {
+          "product": "MOTOROLA AmphisoundX Vibe 120W Soundbar (Black)",
+          "price": "3499",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHKBMBCJXDVZNY&affid=kiranmank"
+        }
+      ],
+      "single": false,
       "date": "2026-12-20"
     }
   }
