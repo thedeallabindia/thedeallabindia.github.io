@@ -1,9 +1,9 @@
 {
-  "generated": "2027-01-01T13:12:27.602870Z",
+  "generated": "2027-01-01T16:12:26.996253Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 165,
+  "total": 166,
   "single": 103,
-  "multi": 62,
+  "multi": 63,
   "no_link": 59,
   "entries": {
     "18110667776266182": {
@@ -3166,6 +3166,30 @@
           "product": "Creation By London Hills Printed Men Round Neck T-Shirt (Brown, Dark Green)",
           "price": "448",
           "url": "https://www.flipkart.com/product/p/itm?pid=TSHHNZSCXWWQNPRW&affid=kiranmank"
+        }
+      ],
+      "single": false,
+      "date": "2027-01-01"
+    },
+    "17949856851376408": {
+      "post_url": "https://www.instagram.com/reel/DhqBdyFMOG3/",
+      "product": "boAt Rockerz 260 Neckband (Black, Orange)",
+      "price": "999",
+      "links": [
+        {
+          "product": "boAt Rockerz 260 Neckband (Black, Orange)",
+          "price": "999",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCGD52TTWUJZX4M&affid=kiranmank"
+        },
+        {
+          "product": "Mivi DuoPods Sync TWS Earbuds (Graphite Black), New Launch",
+          "price": "799",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHPJMH8EBYHGGQ&affid=kiranmank"
+        },
+        {
+          "product": "boAt 10000mAh 22.5W Wired & Wireless MagSafe Power Bank (Deep Blue)",
+          "price": "1699",
+          "url": "https://www.flipkart.com/product/p/itm?pid=PWBHNYXDC9QK8AYH&affid=kiranmank"
         }
       ],
       "single": false,
