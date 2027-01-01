@@ -1,9 +1,9 @@
 {
-  "generated": "2027-01-01T10:12:38.890519Z",
+  "generated": "2027-01-01T13:12:27.602870Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 163,
+  "total": 165,
   "single": 103,
-  "multi": 60,
+  "multi": 62,
   "no_link": 59,
   "entries": {
     "18110667776266182": {
@@ -3117,6 +3117,59 @@
       ],
       "single": false,
       "date": "2026-12-20"
+    },
+    "18486792979139673": {
+      "post_url": "https://www.instagram.com/p/DhpwFbJjttB/",
+      "product": "VGR V-055 Professional Hair Trimmer",
+      "price": "999",
+      "links": [
+        {
+          "product": "VGR V-055 Professional Hair Trimmer",
+          "price": "999",
+          "url": "https://www.flipkart.com/product/p/itm?pid=TMRFT7RH5G89GXVY&affid=kiranmank"
+        },
+        {
+          "product": "MOTOROLA AmphisoundX with HDMI Arc 100.1W Bluetooth Soundbar",
+          "price": "2999",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCG42SG53N8PYYQ&affid=kiranmank"
+        },
+        {
+          "product": "ZEBRONICS Pure Pixel 48.26 cm (19 inch) HD Monitor (Zeb-Mon-19/48-3)",
+          "price": "2886",
+          "url": "https://www.flipkart.com/product/p/itm?pid=MONHTH2DFFTQGCJM&affid=kiranmank"
+        },
+        {
+          "product": "Mivi Fort Sonic 400 Soundbar, 5.1 Channel",
+          "price": "5799",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHE36MGRSEDCXF&affid=kiranmank"
+        }
+      ],
+      "single": false,
+      "date": "2027-01-01"
+    },
+    "17883288237650622": {
+      "post_url": "https://www.instagram.com/p/DhpwIcBjvtq/",
+      "product": "Youthnic Women Embroidered Straight Kurta",
+      "price": "408",
+      "links": [
+        {
+          "product": "Youthnic Women Embroidered Straight Kurta",
+          "price": "408",
+          "url": "https://www.flipkart.com/product/p/itm?pid=KTAH449DVZK8ZWCV&affid=kiranmank"
+        },
+        {
+          "product": "fantasy fab Women Embroidered Straight Kurta",
+          "price": "398",
+          "url": "https://www.flipkart.com/product/p/itm?pid=KTAGBVZKWNCJMMGP&affid=kiranmank"
+        },
+        {
+          "product": "Creation By London Hills Printed Men Round Neck T-Shirt (Brown, Dark Green)",
+          "price": "448",
+          "url": "https://www.flipkart.com/product/p/itm?pid=TSHHNZSCXWWQNPRW&affid=kiranmank"
+        }
+      ],
+      "single": false,
+      "date": "2027-01-01"
     }
   }
 }
