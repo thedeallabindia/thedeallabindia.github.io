@@ -1,8 +1,8 @@
 {
-  "generated": "2027-01-01T04:12:20.884811Z",
+  "generated": "2027-01-01T07:12:22.795015Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 161,
-  "single": 102,
+  "total": 162,
+  "single": 103,
   "multi": 59,
   "no_link": 59,
   "entries": {
@@ -3080,6 +3080,20 @@
           "product": "TRIGGR Horizon 16 (Elite Black)",
           "price": "749",
           "url": "https://www.flipkart.com/product/p/itm?pid=ACCHHHSBZ5GZDZQT&affid=kiranmank"
+        }
+      ],
+      "single": true,
+      "date": "2026-12-20"
+    },
+    "17985510924178088": {
+      "post_url": "https://www.instagram.com/p/DhpF_SKjise/",
+      "product": "GOBOULT Z40 Pro v2.0 ANC (Jungle)",
+      "price": "1099",
+      "links": [
+        {
+          "product": "GOBOULT Z40 Pro v2.0 ANC (Jungle)",
+          "price": "1099",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCGSZCDUPBHF9F4&affid=kiranmank"
         }
       ],
       "single": true,
