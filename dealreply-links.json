@@ -1,9 +1,9 @@
 {
-  "generated": "2027-01-01T07:12:22.795015Z",
+  "generated": "2027-01-01T10:12:38.890519Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 162,
+  "total": 163,
   "single": 103,
-  "multi": 59,
+  "multi": 60,
   "no_link": 59,
   "entries": {
     "18110667776266182": {
@@ -3097,6 +3097,25 @@
         }
       ],
       "single": true,
+      "date": "2026-12-20"
+    },
+    "18088574066405964": {
+      "post_url": "https://www.instagram.com/reel/DhpXAYaOIBJ/",
+      "product": "LEAD — TRIGGR Kraken X4 (Snow Carmine)",
+      "price": "699",
+      "links": [
+        {
+          "product": "LEAD — TRIGGR Kraken X4 (Snow Carmine)",
+          "price": "699",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCH2WWTWR74GQDJ&affid=kiranmank"
+        },
+        {
+          "product": "Portronics Harmonics Twins S16 (Beige)",
+          "price": "799",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCH2AQGA7V9CHGK&affid=kiranmank"
+        }
+      ],
+      "single": false,
       "date": "2026-12-20"
     }
   }
