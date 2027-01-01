@@ -1,8 +1,8 @@
 {
-  "generated": "2027-01-01T01:12:20.471360Z",
+  "generated": "2027-01-01T04:12:20.884811Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 160,
-  "single": 101,
+  "total": 161,
+  "single": 102,
   "multi": 59,
   "no_link": 59,
   "entries": {
@@ -3069,6 +3069,20 @@
         }
       ],
       "single": false,
+      "date": "2026-12-20"
+    },
+    "18226677301356035": {
+      "post_url": "https://www.instagram.com/p/Dho4cjFjEKh/",
+      "product": "TRIGGR Horizon 16 (Elite Black)",
+      "price": "749",
+      "links": [
+        {
+          "product": "TRIGGR Horizon 16 (Elite Black)",
+          "price": "749",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHHHSBZ5GZDZQT&affid=kiranmank"
+        }
+      ],
+      "single": true,
       "date": "2026-12-20"
     }
   }
