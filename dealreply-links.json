@@ -1,9 +1,9 @@
 {
-  "generated": "2027-01-02T13:12:25.175384Z",
+  "generated": "2027-01-02T13:16:13.310606Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 168,
+  "total": 170,
   "single": 104,
-  "multi": 64,
+  "multi": 66,
   "no_link": 59,
   "entries": {
     "18110667776266182": {
@@ -3232,6 +3232,59 @@
       ],
       "single": false,
       "date": "2027-01-01"
+    },
+    "18103783661676511": {
+      "post_url": "https://www.instagram.com/p/DhsU_6YDiu_/",
+      "product": "Noise Colorfit Icon 2 Smartwatch (Midnight Gold)",
+      "price": "1299",
+      "links": [
+        {
+          "product": "Noise Colorfit Icon 2 Smartwatch (Midnight Gold)",
+          "price": "1299",
+          "url": "https://www.flipkart.com/noise-colorfit-icon-2-1-8-display-bluetooth-calling-ai-voice-assistant-smartwatch/p/itm4972b80df3e9f?pid=SMWGEH7V3NRGVPQ9&affid=kiranmank"
+        },
+        {
+          "product": "VGR V-071 Professional Trimmer",
+          "price": "999",
+          "url": "https://www.flipkart.com/vgr-v-071-professional-trimmer-120-min-runtime-4-length-settings/p/itm219d2f78dfcdd?pid=TMRFXEZGR2FTPCT3&affid=kiranmank"
+        },
+        {
+          "product": "HOPPUP Xo6 Gaming Earbuds",
+          "price": "739",
+          "url": "https://www.flipkart.com/hoppup-xo6-gaming-earbuds-35ms-low-latency-rgb-led-13mm-drivers-50h-playtime-bluetooth/p/itma7accf9fb3ec3?pid=ACCHYKHV8BJHYBZU&affid=kiranmank"
+        },
+        {
+          "product": "Greenchef Multi Electric Kettle 1.2L",
+          "price": "999",
+          "url": "https://www.flipkart.com/greenchef-multi-electric-kettle/p/itmb98a2933e2713?pid=EKTF2Q9XYQUVDQAH&affid=kiranmank"
+        },
+        {
+          "product": "Billion Thunder 60 Soundbar 60W",
+          "price": "1999",
+          "url": "https://www.flipkart.com/billion-thunder-60-60-watts-2-1-channel-immersive-cinematic-experience-eq-modes-w-bluetooth-soundbar/p/itm8950b1fba9734?pid=ACCH9RTEUKGZYGYK&affid=kiranmank"
+        }
+      ],
+      "single": false,
+      "date": "2027-01-02"
+    },
+    "18110609495545593": {
+      "post_url": "https://www.instagram.com/p/DhsVF8ajkIS/",
+      "product": "EDLEY ALLAN Women Embroidered Straight Kurta (Beige)",
+      "price": "433",
+      "links": [
+        {
+          "product": "EDLEY ALLAN Women Embroidered Straight Kurta (Beige)",
+          "price": "433",
+          "url": "https://www.flipkart.com/edley-allan-women-embroidered-straight-kurta/p/itmb16af4c4430b9?pid=KTAHZUAWUFTEDBPV&affid=kiranmank"
+        },
+        {
+          "product": "JODAA Women Printed Anarkali Kurta (Maroon)",
+          "price": "442",
+          "url": "https://www.flipkart.com/jodaa-women-printed-anarkali-kurta/p/itm03710c63a7ee2?pid=KTAHQXCXBRRPUWKU&affid=kiranmank"
+        }
+      ],
+      "single": false,
+      "date": "2027-01-02"
     }
   }
 }
