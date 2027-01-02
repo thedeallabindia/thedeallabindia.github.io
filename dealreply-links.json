@@ -1,8 +1,8 @@
 {
-  "generated": "2027-01-02T13:16:13.310606Z",
+  "generated": "2027-01-02T16:12:20.529720Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 170,
-  "single": 104,
+  "total": 171,
+  "single": 105,
   "multi": 66,
   "no_link": 59,
   "entries": {
@@ -3284,6 +3284,20 @@
         }
       ],
       "single": false,
+      "date": "2027-01-02"
+    },
+    "17938512957425665": {
+      "post_url": "https://www.instagram.com/reel/Dhsj56ivClW/",
+      "product": "boAt Airdopes 161/163 (Pebble Black)",
+      "price": "1159",
+      "links": [
+        {
+          "product": "boAt Airdopes 161/163 (Pebble Black)",
+          "price": "1159",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCG6DS7WDJHGWSH&affid=kiranmank"
+        }
+      ],
+      "single": true,
       "date": "2027-01-02"
     }
   }
