@@ -1,9 +1,9 @@
 {
-  "generated": "2027-01-02T07:12:20.170411Z",
+  "generated": "2027-01-02T10:12:20.557251Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 167,
+  "total": 168,
   "single": 104,
-  "multi": 63,
+  "multi": 64,
   "no_link": 59,
   "entries": {
     "18110667776266182": {
@@ -3207,6 +3207,30 @@
         }
       ],
       "single": true,
+      "date": "2027-01-01"
+    },
+    "18124679542962472": {
+      "post_url": "https://www.instagram.com/reel/Dhr9sLoONoY/",
+      "product": "Aroma NB124 Avenger Neckband (Midnight Black)",
+      "price": "398",
+      "links": [
+        {
+          "product": "Aroma NB124 Avenger Neckband (Midnight Black)",
+          "price": "398",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCH5ZFHZ6FZPDFZ&affid=kiranmank"
+        },
+        {
+          "product": "TRIGGR Roar 8 Bluetooth Speaker (Aqua Green)",
+          "price": "699",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHMSCZYFZYK2JK&affid=kiranmank"
+        },
+        {
+          "product": "EVM EnSonic Wireless Headphone (Grey)",
+          "price": "679",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHHN75K7GH5HZ2&affid=kiranmank"
+        }
+      ],
+      "single": false,
       "date": "2027-01-01"
     }
   }
