@@ -1,8 +1,8 @@
 {
-  "generated": "2027-01-02T01:12:20.842823Z",
+  "generated": "2027-01-02T04:12:22.118971Z",
   "source": "POSTED_LOG.md (parsed by sync_links.py)",
-  "total": 166,
-  "single": 103,
+  "total": 167,
+  "single": 104,
   "multi": 63,
   "no_link": 59,
   "entries": {
@@ -3193,6 +3193,20 @@
         }
       ],
       "single": false,
+      "date": "2027-01-01"
+    },
+    "18120440363165885": {
+      "post_url": "https://www.instagram.com/p/DhrczHJDzzJ/",
+      "product": "boAt Rockerz 371 (Black Sabre)",
+      "price": "999",
+      "links": [
+        {
+          "product": "boAt Rockerz 371 (Black Sabre)",
+          "price": "999",
+          "url": "https://www.flipkart.com/product/p/itm?pid=ACCHEYBVGAYKAQ6Q&affid=kiranmank"
+        }
+      ],
+      "single": true,
       "date": "2027-01-01"
     }
   }
